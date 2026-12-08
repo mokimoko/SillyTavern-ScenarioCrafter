@@ -4,6 +4,10 @@ Earlier releases were not recorded here.
 
 ## Unreleased
 
+## 1.0.4 - 2026-12-07
+
+- Fix clipped lorebook entry lists in the scenario picker so every available entry can be reached by scrolling.
+
 ## 1.0.3 - 2026-11-23
 
 - Keep large character and persona collections responsive with batched label indexing and searchable dropdowns limited to 200 choices, retaining the current selection while filtering.
